@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">App1</string>
+    <string name="login_title">Secure Login</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="status_initial">Enter the password and press Login.</string>
+    <string name="success_message">Login successful!\nAll 5 conditions were satisfied.</string>
+</resources>
